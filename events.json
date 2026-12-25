@@ -1,0 +1,23 @@
+[
+  {
+    "name": "microsoft/TypeScript",
+    "description": "TypeScript is a strongly typed programming language that builds on JavaScript.",
+    "language": "TypeScript",
+    "starredAt": "2025-11-18",
+    "url": "https://github.com/microsoft/TypeScript"
+  },
+  {
+    "name": "sindresorhus/awesome",
+    "description": "A curated list of awesome lists.",
+    "language": "Markdown",
+    "starredAt": "2025-10-04",
+    "url": "https://github.com/sindresorhus/awesome"
+  },
+  {
+    "name": "vercel/next.js",
+    "description": "The React framework for production.",
+    "language": "JavaScript",
+    "starredAt": "2025-08-22",
+    "url": "https://github.com/vercel/next.js"
+  }
+]
